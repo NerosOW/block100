@@ -96,20 +96,19 @@ Recommended contribution workflow:
 git clone https://github.com/your-username/intercept100.git
 cd intercept100
 
-
-	3.	Create a feature branch:
+	3.	Create a feature branch
 
 git checkout -b feat/add-example-com
 
 
-	4.	Implement changes: add folder(s) under Resources/domain/ or Resources/jumpapp/, update domain.js as needed, and run local tests.
+4.	Implement changes: add folder(s) under Resources/domain/ or Resources/jumpapp/, update domain.js as needed, and run local tests.
 	5.	Commit with a clear message describing the change and why it was made:
 
 git add .
 git commit -m "Add support for example.com: auto-expand and ad removal"
 
 
-	6.	Push your branch and open a Pull Request against the upstream repository. In the PR description include:
+		6.	Push your branch and open a Pull Request against the upstream repository. In the PR description include:
 	•	What the change does
 	•	Test steps and test results
 	•	Any limitations or follow-up tasks
