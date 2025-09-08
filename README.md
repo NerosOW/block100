@@ -3,7 +3,7 @@
 </p>
 
 
-																				Intercept100
+   Intercept100
 
 Intercept100 is a Safari browser extension built for iOS 15 / iPadOS 15. It blocks malicious in-page app redirects and removes deceptive ads that attempt to track or steer users into apps. It also detects pages that hide long-form content behind app-redirect tricks and automatically expands the full text to improve the browsing experience and protect user privacy.
 
