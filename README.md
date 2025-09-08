@@ -33,21 +33,21 @@ Quick start — install and run
 
 Project structure (important folders)
 
-Resources/
-├─ jumpapp/         # Rules for preventing app redirects
-│  ├─ <app-folder>/ # Each app redirect has its own folder
-│  │  └─ script.js  # JS that blocks or neutralizes the app redirect
-│  └─ ...
-├─ domain/          # Site-specific rules for removing ads and expanding content
-│  ├─ example.com/
-│  │  ├─ call.js    # Ad-removal code for example.com
-│  │  ├─ read.js    # Auto-expand/read-full-article code for example.com
-│  │  └─ example.com.md  # (optional) human-readable site notes / name
-│  ├─ domain.js     # Mapping of site keys → match rules (see explanation below)
-│  └─ ...
-├─ content.js       # Injects site/app scripts into page context as needed
-├─ background.js    # Background logic, message routing, and runtime config
-└─ ...
+		Resources/
+		├─ jumpapp/         # Rules for preventing app redirects
+		│  ├─ <app-folder>/ # Each app redirect has its own folder
+		│  │  └─ script.js  # JS that blocks or neutralizes the app redirect
+		│  └─ ...
+		├─ domain/          # Site-specific rules for removing ads and expanding content
+		│  ├─ example.com/
+		│  │  ├─ call.js    # Ad-removal code for example.com
+		│  │  ├─ read.js    # Auto-expand/read-full-article code for example.com
+		│  │  └─ example.com.md  # (optional) human-readable site notes / name
+		│  ├─ domain.js     # Mapping of site keys → match rules (see explanation below)
+		│  └─ ...
+		├─ content.js       # Injects site/app scripts into page context as needed
+		├─ background.js    # Background logic, message routing, and runtime config
+		└─ ...
 
 What each part does
 	•	Resources/jumpapp — Contains one folder per app-type redirect. Add or edit files here to neutralize app-open attempts originating from specific scripts or domains. content.js chooses which script to inject based on the page domain and runtime checks.
@@ -93,22 +93,22 @@ Recommended contribution workflow:
 	1.	Fork the repository on GitHub.
 	2.	Clone your fork locally:
 
-git clone https://github.com/your-username/intercept100.git
-cd intercept100
+	git clone https://github.com/your-username/intercept100.git
+	cd intercept100
 
-	3.	Create a feature branch
+3.	Create a feature branch
 
-git checkout -b feat/add-example-com
+		git checkout -b feat/add-example-com
 
 
 4.	Implement changes: add folder(s) under Resources/domain/ or Resources/jumpapp/, update domain.js as needed, and run local tests.
 	5.	Commit with a clear message describing the change and why it was made:
 
-git add .
-git commit -m "Add support for example.com: auto-expand and ad removal"
+		git add .
+		git commit -m "Add support for example.com: auto-expand and ad removal"
 
 
-		6.	Push your branch and open a Pull Request against the upstream repository. In the PR description include:
+	6.	Push your branch and open a Pull Request against the upstream repository. In the PR description include:
 	•	What the change does
 	•	Test steps and test results
 	•	Any limitations or follow-up tasks
